@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nombre de tu proyecto · Difusión filosófica</title>
+<meta name="description" content="Proyecto de difusión filosófica: artículos, videos y encuentros para pensar juntos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --klein: #002FA7;
+    --blanco: #FFFFFF;
+    --negro: #000000;
+    --titulos: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --texto: "Newsreader", Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--blanco);
+    color: var(--negro);
+    font-family: var(--texto);
+    font-size: 1.2rem;
+    line-height: 1.7;
+  }
+  a:focus-visible { outline: 3px solid var(--negro); outline-offset: 3px; }
+  .sobre-azul a:focus-visible { outline-color: var(--blanco); }
+  .envoltura { max-width: 46rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* Bloques azules: texto blanco */
+  .sobre-azul { background: var(--klein); color: var(--blanco); }
+  .sobre-azul a { color: var(--blanco); }
+
+  /* Encabezado */
+  .sitio { padding: 1.4rem 0; }
+  .sitio .envoltura {
+    display: flex; flex-wrap: wrap; gap: .75rem 2rem;
+    justify-content: space-between; align-items: baseline;
+  }
+  .marca { font-family: var(--titulos); font-weight: 800; font-size: 1.05rem; }
+  .sitio nav { display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; font-family: var(--titulos); font-weight: 500; font-size: .95rem; }
+  .sitio nav a { text-decoration: none; }
+  .sitio nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  /* Portada */
+  .portada { padding: 4rem 0 6rem; }
+  .portada h1 {
+    font-family: var(--titulos);
+    font-weight: 800;
+    font-size: clamp(2.6rem, 9vw, 5.2rem);
+    line-height: 1.02;
+    letter-spacing: -.03em;
+    margin: 0 0 2rem;
+  }
+  .portada p { font-size: 1.35rem; max-width: 33rem; margin: 0 0 2.5rem; }
+  .boton {
+    display: inline-block;
+    background: var(--blanco); color: var(--negro) !important;
+    font-family: var(--titulos); font-weight: 800; font-size: 1rem;
+    padding: .9rem 1.6rem; text-decoration: none;
+    border: 2px solid var(--blanco);
+  }
+  .boton:hover { background: var(--klein); color: var(--blanco) !important; }
+
+  /* Secciones blancas: texto negro */
+  .bloque { padding: 4rem 0; }
+  .bloque + .bloque { border-top: 4px solid var(--negro); }
+  h2 { font-family: var(--titulos); font-weight: 800; font-size: 2rem; letter-spacing: -.02em; margin: 0 0 1.5rem; }
+  h3 { font-family: var(--titulos); font-weight: 800; font-size: 1.3rem; letter-spacing: -.01em; line-height: 1.25; margin: 0 0 .3rem; }
+  .bloque a { color: var(--negro); text-underline-offset: 4px; }
+  .bloque a:hover { color: var(--klein); }
+
+  .entrada { padding: 1.4rem 0; border-top: 1px solid var(--negro); }
+  .entrada p { margin: .3rem 0 0; }
+  .fecha { font-family: var(--titulos); font-weight: 500; font-size: .9rem; }
+
+  /* Cita en azul */
+  .cita { padding: 5rem 0; }
+  .cita blockquote { margin: 0; }
+  .cita q {
+    quotes: "“" "”";
+    display: block;
+    font-style: italic; font-size: clamp(1.6rem, 4.5vw, 2.4rem); line-height: 1.35;
+  }
+  .cita footer { font-family: var(--titulos); font-weight: 500; font-size: .95rem; margin-top: 1.5rem; }
+
+  /* Contacto en negro */
+  .contacto { background: var(--negro); color: var(--blanco); padding: 4rem 0 3rem; }
+  .contacto a { color: var(--blanco); text-underline-offset: 4px; }
+  .contacto a:hover { text-decoration-thickness: 3px; }
+  .contacto a:focus-visible { outline-color: var(--blanco); }
+  .redes { display: flex; flex-wrap: wrap; gap: .5rem 1.8rem; margin: 0 0 2rem; padding: 0; list-style: none; font-family: var(--titulos); font-weight: 500; }
+  .derechos { font-size: .95rem; margin: 0; }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header class="sitio sobre-azul">
+  <div class="envoltura">
+    <span class="marca">Nombre de tu proyecto</span>
+    <nav aria-label="Principal">
+      <a href="#proyecto">Sobre el proyecto</a>
+      <a href="#publicaciones">Publicaciones</a>
+      <a href="#encuentros">Encuentros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="portada sobre-azul">
+    <div class="envoltura">
+      <h1>La filosofía no es solo de los libros: es de todos.</h1>
+      <p>Un espacio para pensar en voz alta: artículos, conversaciones y encuentros que acercan las grandes preguntas a la vida cotidiana.</p>
+      <a class="boton" href="#publicaciones">Leer lo último</a>
+    </div>
+  </div>
+
+  <section class="bloque" id="proyecto">
+    <div class="envoltura">
+      <h2>Sobre el proyecto</h2>
+      <p>Aquí va una descripción breve de tu proyecto: quién lo impulsa, por qué nació y a quién está dirigido. Dos o tres párrafos son suficientes.</p>
+      <p>Puedes contar qué temas te interesan, por ejemplo ética, filosofía política, filosofía antigua o pensamiento latinoamericano.</p>
+    </div>
+  </section>
+
+  <section class="cita sobre-azul" aria-label="Cita">
+    <div class="envoltura">
+      <blockquote>
+        <q>Aquí puedes poner una frase de un filósofo o filósofa que represente el espíritu de tu proyecto.</q>
+        <footer>Nombre del autor o autora, <cite>título de la obra</cite></footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="bloque" id="publicaciones">
+    <div class="envoltura">
+      <h2>Publicaciones</h2>
+
+      <article class="entrada">
+        <span class="fecha">Enero 2027</span>
+        <h3><a href="#">Título del primer artículo</a></h3>
+        <p>Una o dos frases que resuman de qué trata este texto.</p>
+      </article>
+
+      <article class="entrada">
+        <span class="fecha">Diciembre 2026</span>
+        <h3><a href="#">Título del segundo artículo</a></h3>
+        <p>Una o dos frases que resuman de qué trata este texto.</p>
+      </article>
+
+      <article class="entrada">
+        <span class="fecha">Noviembre 2026</span>
+        <h3><a href="#">Título de un video o episodio de podcast</a></h3>
+        <p>Una o dos frases sobre el contenido.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="bloque" id="encuentros">
+    <div class="envoltura">
+      <h2>Encuentros</h2>
+      <article class="entrada">
+        <span class="fecha">Fecha por definir · Lugar o enlace en línea</span>
+        <h3>Nombre del taller, café filosófico o charla</h3>
+        <p>Descripción breve y cómo apuntarse.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="contacto" id="contacto">
+  <div class="envoltura">
+    <h2>Contacto</h2>
+    <p>¿Quieres colaborar, proponer un tema o invitarnos a un evento? Escríbenos.</p>
+    <ul class="redes">
+      <li><a href="mailto:tucorreo@ejemplo.com">tucorreo@ejemplo.com</a></li>
+      <li><a href="https://instagram.com/tuusuario">Instagram</a></li>
+      <li><a href="https://youtube.com/@tucanal">YouTube</a></li>
+    </ul>
+    <p class="derechos">© 2026 Nombre de tu proyecto</p>
+  </div>
+</footer>
+
+</body>
+</html>
